@@ -1,5 +1,5 @@
 context:
-  version: "0.5.0"
+  version: "1.2.0"
 
 recipe:
   name: dora-rs-suite
@@ -7,10 +7,10 @@ recipe:
 
 source:
   url: https://github.com/dora-rs/dora/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e31b9b8fb3fb442407a7ef4b258249bc41d100fd872d5417ebd5fecce6ea7748
+  sha256: b029dae901146f208c71d4db78ea0b75bdd0fa0db702d6e71f55917d58e37886
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   - package:
